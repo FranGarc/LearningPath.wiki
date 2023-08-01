@@ -17,9 +17,11 @@ Just code everything into the Activity class. Hardcode the following data to fee
 # Reserach terms.
 * Composable
 * LazyColumn
-* AsyncImage
 * Text
 * Row 
+* Android Manifest
+* Permission Internet
+* AsyncImage / coil
 
 
 # Additional resources.
