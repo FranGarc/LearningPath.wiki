@@ -26,6 +26,7 @@ Just code everything into the Activity class. Hardcode the following data to fee
 
 Use the following Json to create the list of elements. The Android Studio plugin "Json to Kotlin Class" will help you creating the data class structure, but you'll need to hardocde the values manually.
 
+```
 {
  [
     {
@@ -130,3 +131,4 @@ Use the following Json to create the list of elements. The Android Studio plugin
     }
   ]
 }
+```
