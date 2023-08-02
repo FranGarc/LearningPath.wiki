@@ -1,5 +1,5 @@
 
-# Topic: Compose GUI.
+# Topic: Compose GUI - Simple List.
 Jetpack Compose Android’s modern toolkit for building native UI. It makes building Android UI faster and easier.
 
 Compose uses a declarative API, which means that all you need to do is describe your UI - Compose takes care of the rest.
@@ -9,7 +9,10 @@ With Compose, you build small, stateless components that are not tied to a speci
 In Compose, state is explicit and passed to the composable. That way there’s one single source of truth for the state, making it encapsulated and decoupled. Then, as app state changes, your UI automatically updates.
 
 # Task: Simple list.
-Create a screen that displays a list of elements. Each element will contain a text and a remote image.
+Create a screen that displays a list of elements. 
+The list will have a 5dp padding in each side.
+Each element will be 120dp high and occupy the whole width. 
+Each element will contain a text and a remote image. The image will be aligned to one extrem of the element, the text will be centred vertically, next to the image with 10dp padding to separate both.
 
 # Tips & Advice.
 Just code everything into the Activity class. Hardcode the following data to feed the list in a separate class called DataSource to keep the Activity code a bit cleaner.
@@ -17,18 +20,15 @@ Just code everything into the Activity class. Hardcode the following data to fee
 # Reserach terms.
 * Composable
 * LazyColumn
+* AsyncImage
 * Text
 * Row 
-* Android Manifest
-* Permission Internet
-* AsyncImage / coil
 
 
 # Additional resources.
 
 Use the following Json to create the list of elements. The Android Studio plugin "Json to Kotlin Class" will help you creating the data class structure, but you'll need to hardocde the values manually.
 
-```
 {
  [
     {
@@ -133,4 +133,3 @@ Use the following Json to create the list of elements. The Android Studio plugin
     }
   ]
 }
-```
