@@ -1,6 +1,6 @@
 # Topic: Compose GUI - Scaffold and First Navigation Refactor.
 
-We'll learn about scaffolding, 
+We'll learn about scaffolding. Scaffold is a container with convenient "slots" for various components and other screens elements.
 
 Having just one NavController in the activity forces us to pass it around between screens in a way that's not sustainable. We need each screen to hold its own navitation.
 
