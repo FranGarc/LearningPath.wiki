@@ -1,4 +1,4 @@
-# Topic: Compose GUI - Scaffold and Navigation Refactor.
+# Topic: Compose GUI - Scaffold and First Navigation Refactor.
 
 We'll learn about scaffolding, 
 
