@@ -9,9 +9,11 @@ After that, we'll start working with data access as suspend functions, since tha
 
 # Task: Refactor Logic.
 
-Modify our MockDataSource current functions' signature to make them suspend functions.
+Modify our MockDataSource current functions' signature to make them suspend functions. They must return a Flow of the <Type> they were returning before (PokemonList / PokemonDetail). Add it a delay of at least 1000 (1 second) to simulate loading times.
 
-Each screen will have its own ViewModel. Each viewmodel will have a uiState stateflow to transmit the information (list of pokemon, detail data) to the respective screen. Each screen will be observing. 
+Each screen will have its own ViewModel. 
+Each viewmodel will have a uiState stateflow to transmit the information (list of pokemon, detail data) to the respective screen. Said stateflow will _collect_ the information from the DataSource flow.
+Each screen will be observing. 
 
 Each ViewModel will need to instantiate a MockDataSource object, which for now will be MockDataSource.
 
@@ -42,7 +44,8 @@ MutableStateFlows need to be initialized inmediately with some value. This is no
 * ViewModelScope
 * Flow
 * StateFlow
-* collectAsState
+* emit
+* collect
 
 
 
