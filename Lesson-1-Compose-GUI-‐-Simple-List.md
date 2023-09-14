@@ -9,25 +9,32 @@ With Compose, you build small, stateless components that are not tied to a speci
 In Compose, state is explicit and passed to the composable. That way there’s one single source of truth for the state, making it encapsulated and decoupled. Then, as app state changes, your UI automatically updates.
 
 # Task: Simple list.
-Create a screen that displays a list of elements. 
-The list will have a 5dp padding in each side.
-Each element will be 120dp high and occupy the whole width. 
-Each element will contain a text and a remote image. The image will be aligned to one extrem of the element, the text will be centred vertically, next to the image with 10dp padding to separate both.
+Create a screen that displays a list of elements. Each element will contain a pokemon's name and its image (sprite). There's mock data in [Additional resources](#additional-resources) section for it.
+
+## Requisites
+* The list will have a 5dp padding in each side.
+* Each element will be 120dp high and occupy the whole width. 
+* Each element will contain a text and a remote image. The image will be aligned to one extrem of the element, the text will be centred vertically, next to the image with 10dp padding to separate both.
+* Use different icons for _placeholder_ (what the app will show as an image is still loading) and for _error_ (what the app shows when the image from the URL couldn't be loaded for some reason)
 
 # Tips & Advice.
-Just code everything into the Activity class. Hardcode the following data to feed the list in a separate class called DataSource to keep the Activity code a bit cleaner.
+* Hardcode the data in [Additional resources](#additional-resources) to feed the list in a separate class called DataSource to keep the Activity code a bit cleaner. Just code everything else into the Activity class. We'll be refactoring in future lessons.
+* A list in Compose is made from a LazyColumn (list container) and a Row (element container). Research how to feed the data from DataSource into the LazyColumn.
+* Since the images we're using are stored remotely, we'll need to use a way to load them remotely. Research Coil for that. Look for a way to decide what to display while loading and what to display if the load ended up in an error. Use Log class to output information of the image loading into the logcat.
 
 # Reserach terms.
 * Composable
 * LazyColumn
-* AsyncImage
-* Text
 * Row 
+* AsyncImage / Coil
+* Text
+* Log class
+
 
 
 # Additional resources.
 
-Use the following Json to create the list of elements. The Android Studio plugin "Json to Kotlin Class" will help you creating the data class structure, but you'll need to hardocde the values manually.
+Use the following Json to create the list of elements. The Android Studio plugin **Json to Kotlin Class** will help you creating the data class structure, but you'll need to hardocde the values manually.
 
 {
  [
