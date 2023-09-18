@@ -6,9 +6,18 @@ Having just one NavController in the activity forces us to pass it around betwee
 
 
 
-# Task: Refactor Navigation.
+# Task: Scaffold and Refactor Navigation.
 
-Using Scaffold, add a bottom navigation bar to our List screen. It should have two clickable icons, we'll use Home and Favourite default icons for now. actions for the buttons must be arguments to the composable. For practice, let the Favourite action be to display the pokemon details screen.
+Use Scaffold to add a bottom bar to the List screen and a top bar to the Detail screen.
+
+Refactor the navigation so that instead of propagating the NavHost, you just need to propagate lambdas.
+
+## Example GUI
+This is a mere example, don't let it limit your design.
+
+
+## Requisites
+Using Scaffold, add a bottom navigation bar to our List screen. It should have two clickable icons, we'll use Home and Favourite default icons for now. Actions for the buttons must be lambda arguments to the composable. For practice, let the Favourite action be to display the pokemon details screen, and Home button be the default state.
 
 Using Scaffold, add a topbar for the detail screen. It will have the pokemon name and a IconButton to navigate up, it will take a lambda for the navigation.
 
