@@ -6,29 +6,46 @@ The Navigation component provides support for Jetpack Compose applications. You 
 # Task: Navigate to Detail.
 Create a Detail screen that displays de Details of a given pokemon. The composable function needs to take the pokemon name as parameter to know which one's details to display.
 
-Detail screen will contain (in order)
-* The pokemon image (default sprite) taking half of the screen.
-* Name in bold and 40sp, horizontally centered, 5dp margin to the image.
-* Type(s): Some pokemon have 1 type, others have 2. If it's dual, separate them with a /
-* Weight and Height need to be recalculated from hectograms to kg, and from decimeters to cm.
-* Stats: they're six, the value is between 1 and 255. LinearProgressIndicator could be used for this.
+## Example GUI
+This is a mere example, don't let it limit your design.
 
-Set up the compose navigation dependency implementation "androidx.navigation:navigation-compose:2.4.0"
 
-Set up a simple NavHost so that the app will start in the PokemonList screen and add a route to pokemonDetail screen, which will need a parameter(the name of the pokemon).
+## Requisites
+* Detail screen will contain (in order)
+  * The pokemon image (default sprite) taking half of the screen.
+  * Name in bold and 40sp, horizontally centered, 5dp margin to the image.
+  * Type(s): Some pokemon have 1 type, others have 2. If it's dual, separate them   with a /
+  * Weight and Height need to be recalculated from hectograms to kg, and from decimeters to cm.
+  * Stats: they're six, the value is between 1 and 255. LinearProgressIndicator could be used for this.
+* Set up a simple NavHost so that the app will start in the PokemonList screen and add a route to pokemonDetail screen, which will need a parameter (the name of the pokemon).
 
 # Tips & Advice.
-Trying to keep coding all in MainActivity will result in a mess, so make the packages /ui/screens/pokemonlist and /ui/screens/pokemondetail. Add the composable function of each screen in its own file to its package.
+Trying to keep coding all in MainActivity will result in a mess, so create the following packages
+```
+/ui/screens/pokemonlist/ 
+/ui/screens/pokemondetail/ 
+```
+Add the composable function of each screen in its own file to its package.
 
-At this point, you'll have several data classes. To avoid mess, move them to a model package.
+At this point, you'll have several data classes. To avoid mess, create a data package and move them to it
+```
+ /data/ 
+ ```
 
-The detail screen can get a bit complex. It's better to get a ui/<screen> structure of packages and create there files to hold the composables.
+* The detail screen can get a bit complex. It's better to get a ui/<screen> structure of packages and create there separate files to hold each composable.
 
-You should notice that you repeat some elements (mostly Text) with the exact same configuration (font size, font weight, padding, etc). You can create a reusable composable like LabelText (usually in bold), ValueText (default font weight), etc. Keep them in ui/common package.
+* You should notice that you repeat some elements (mostly Text) with the exact same configuration (font **size**, **font weight**, **padding**, etc). You can create a reusable composable in a separate package like 
+```
+/ui/common/
 
-Place all navigation code in the MainActivity - though this will change in future lessons. 
+ LabelText (usually in bold)
+ ValueText (default font weight)
+ etc. 
+```
 
-The NavHost will need to be passed to the PokemonList screen in order to use it to navigate when the user clicks on one of the list elements. This will "break" your previews, comment them out for this lesson.
+* Place all navigation code in the MainActivity - though this will change in future lessons. 
+
+* You'll need to propagate the NavHost to the PokemonList screen in order to use it to navigate when the user clicks on one of the list elements. This will "break" your previews, comment them out for this lesson.
 
 By now, you can leave the detail screen via "back button".
 
@@ -40,7 +57,8 @@ Hardcode the following data to feed the list in a separate class called DataSour
 * Passing arguments between destinations
 * LinearProgressIndicator (optional, just for looks)
 
-
+## Dependencies
+* implementation("androidx.navigation:navigation-compose:2.4.0")
 
 # Additional resources.
 
