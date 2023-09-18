@@ -11,6 +11,12 @@ In Compose, state is explicit and passed to the composable. That way there’s o
 # Task: Simple list.
 Create a screen that displays a list of elements. Each element will contain a pokemon's name and its image (sprite). There's mock data in [Additional resources](#additional-resources) section for it.
 
+## Example GUI
+This is a mere example, don't let it limit your design.
+
+![lesson-1](https://github.com/FranGarc/LearningPath/assets/75720705/18b4d658-5f1f-446e-8177-e881f637182e)
+
+
 ## Requisites
 * The list will have a 5dp padding in each side.
 * The elements:
