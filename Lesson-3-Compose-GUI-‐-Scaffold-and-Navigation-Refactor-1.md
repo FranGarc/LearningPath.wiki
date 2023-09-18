@@ -16,6 +16,10 @@ Refactor the navigation so that instead of propagating the NavHost, you just nee
 This is a mere example, don't let it limit your design.
 
 
+![lesson-3-1](https://github.com/FranGarc/LearningPath/assets/75720705/8149262d-9141-4eba-a0b4-c1f739df8a75)
+![lesson-3-2](https://github.com/FranGarc/LearningPath/assets/75720705/886f9fb2-fe76-4ecd-b205-59500a290302)
+
+
 ## Requisites
 Using Scaffold, add a bottom navigation bar to our List screen. It should have two clickable icons, we'll use Home and Favourite default icons for now. Actions for the buttons must be lambda arguments to the composable. For practice, let the Favourite action be to display the pokemon details screen, and Home button be the default state.
 
