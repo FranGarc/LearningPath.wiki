@@ -22,7 +22,10 @@ Create a screen that displays a list of elements. Each element will contain a po
 # Tips & Advice.
 * Hardcode the data in [Additional resources](#additional-resources) to feed the list in a separate class called DataSource to keep the Activity code a bit cleaner. Just code everything else into the Activity class. We'll be refactoring in future lessons.
 * A list in Compose is made from a LazyColumn (list container) and a Row (element container). Research how to feed the data from DataSource into the LazyColumn.
-* Since the images we're using are stored remotely, we'll need to use a way to load them remotely. Research Coil for that. Look for a way to decide what to display while loading and what to display if the load ended up in an error. Use Log class to output information of the image loading into the logcat.
+* Remote Image
+  * Since the images we're using are stored remotely, we'll need to use a way to load them remotely. Research Coil for that. 
+  * Get two different icons (svg are the best scalling for different screens). Use one of them as a _placeholder_ while the image is loading, and the other for the _error_ image - the one that shows up when there was an issue loading up the remote image. 
+
 
 
 # Reserach terms.
