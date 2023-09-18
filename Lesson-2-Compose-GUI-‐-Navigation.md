@@ -9,6 +9,8 @@ Create a Detail screen that displays de Details of a given pokemon. The composab
 ## Example GUI
 This is a mere example, don't let it limit your design.
 
+![lesson-2-1](https://github.com/FranGarc/LearningPath/assets/75720705/31d10fd5-0741-419f-b686-cad2c1bd68f0)
+
 
 ## Requisites
 * Detail screen will contain (in order)
