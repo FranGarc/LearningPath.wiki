@@ -10,6 +10,7 @@ Create a Detail screen that displays de Details of a given pokemon. The composab
 This is a mere example, don't let it limit your design.
 
 ![lesson-2-1](https://github.com/FranGarc/LearningPath/assets/75720705/31d10fd5-0741-419f-b686-cad2c1bd68f0)
+![lesson-2-2](https://github.com/FranGarc/LearningPath/assets/75720705/34ae0251-accd-4c97-8203-49ed3e101432)
 
 
 ## Requisites
