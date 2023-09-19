@@ -54,7 +54,7 @@ By now, you can leave the detail screen via "back button".
 
 Hardcode the following data to feed the list in a separate class called DataSource to keep the Activity code a bit cleaner.
 
-# Reserach terms.
+# Research terms.
 * NavHostController
 * NavHost
 * Passing arguments between destinations

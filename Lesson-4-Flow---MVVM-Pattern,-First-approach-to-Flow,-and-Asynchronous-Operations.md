@@ -11,13 +11,14 @@ After that, we'll start working with data access as suspend functions, since tha
 
 Modify our MockDataSource current functions' signature to make them suspend functions. They must return a Flow of the <Type> they were returning before (PokemonList / PokemonDetail). Add it a delay of at least 1000 (1 second) to simulate loading times.
 
+## Requisites
 Each screen will have its own ViewModel. 
-Each viewmodel will have a uiState stateflow to transmit the information (list of pokemon, detail data) to the respective screen. Said stateflow will _collect_ the information from the DataSource flow.
-Each screen will be observing. 
+Each viewmodel will have a stateflow to transmit the information (list of pokemon, detail data) to the respective screen. Said stateflow will _collect_ the information from the DataSource flow.
+Each screen will be observing said stateflow. 
 
-Each ViewModel will need to instantiate a MockDataSource object, which for now will be MockDataSource.
+Each ViewModel will need to instantiate a MockDataSource object.
 
-When our Screens used to call directly to MockDataSource for the data, now they'll have to get it from their respective ViewModel. Since it will be a suspend function, view (Screen) will need to use a CoroutineScope with an IO dispatcher.
+Up until now, our Screens used to call directly to MockDataSource for the data, now they'll have to get it from their respective ViewModel. Since it will be a suspend function, view (Screen) will need to use a CoroutineScope with an IO dispatcher.
 
 The ViewModel will get the data from the DataSource.
 
@@ -35,7 +36,7 @@ MutableStateFlows need to be initialized inmediately with some value. This is no
 
 
 
-# Reserach terms.
+# Research terms.
 * MVVM
 * ViewModel
 * Coroutines

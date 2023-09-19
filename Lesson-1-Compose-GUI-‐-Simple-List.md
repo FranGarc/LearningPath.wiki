@@ -34,7 +34,7 @@ This is a mere example, don't let it limit your design.
 
 
 
-# Reserach terms.
+# Research terms.
 * Composable
 * LazyColumn
 * Row 

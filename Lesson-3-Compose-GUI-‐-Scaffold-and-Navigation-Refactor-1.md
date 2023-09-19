@@ -38,7 +38,7 @@ Breaking composables into smaller chunks will allow you to keep the screen funct
 
 
 
-# Reserach terms.
+# Research terms.
 * Scaffold
 * TopAppBar
 * NavigationBar
