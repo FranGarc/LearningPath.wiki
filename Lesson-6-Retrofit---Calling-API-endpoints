@@ -3,7 +3,7 @@
 When using an API Rest, the most popular library to do so is Retrofit. It takes care of the http communication, if well it needs to be used inside asynchronous scopes such as viewModelScope.
 
 
-# Task: Implement API communication with Retrofit.
+# Task: Implement API communication with Retrofit. 
 
 
 If you check the response of the two API endpoints we'll be using [pokemonList](
@@ -11,7 +11,7 @@ https://pokeapi.co/api/v2/pokemon?limit=150&offset=0) and [pokemonDetail](https:
 * Move current data stuff (both the DataSource and the model package) into /data/mock/
 * create the /data/remote/model package to put the new data classes in it.
 * create the new DAO objects from the JSON (using _JSON 2 kotlin_ plugin) that actually comes from the API. We won't be needing all of the new classes, so study the json which ones will contain the information we need to populate/instantiate our domain objects. Remember to rename the ones we'll be using so they end in "Dao". **Remember to change the "Any?" types** for the actual nullable type (i.e. String?, Int?, etc) you may be getting.
-* change the mapper methods in the Domain layer so that the DTO get the informaton from the new DAO classes
+* change the mapper methods in the Domain layer so that the DTO get the informaton from the new DAO classes.
 
 Once that's done, you can start with the Retrofit part - you needed the data classes to be able to define their returns.
 
