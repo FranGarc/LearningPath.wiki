@@ -38,12 +38,13 @@ Also a usecase package inside domain to store our UseCases.
 ## Requisites
 
 * Create a /domain package.
-* Create a DataSourceAdapter Interface inside the domain package. Give it the _getPokemonList()_ and _getPokemonDetails(pokemonName)_ methods. Return types must be the same as our MockDataSource methods currently have.
-* Have our MockDataSource implement the Interface you just created.
 * Create a /domain/model package.
 * Create the Data Transfer Objects (for this moment, copy the ones in /data/model and add "Dto" to the end of their name: i.e. PokemonDto).
 * Rename the classes in /data/model to end in "Dao": i.e. PokemonDao.
-* Give the DTO main classes (PokemonDto and PokemonDetailDto) mapper functions so you can instantiate a DTO object from a DAO object.
+* Create a DataSourceAdapter Interface inside the domain package. Give it the _getPokemonList()_ and _getPokemonDetails(pokemonName)_ methods. Return types must be Dto, this is, domain objects.
+* Give the DTO main classes (PokemonDto and PokemonDetailDto) mapper extension functions so you can instantiate a DTO object from a DAO object. Check [Tips & Advice](#tips--advice) for a signature sample 
+* Have our MockDataSource implement the Interface you just created. You'll need to change the return type to the Domain ones. Use the mappers for that.
+
 * Create a /domain/usecase packages.
 * Create two usecases, GetPokemonList and GetPokemonDetails inside that package. Each will call the _getPokemonList_ and _getPokemonDetails_ from the adapter interface.
 * Have each ViewModel call to the corresponding UseCase instead of calling directly to the MockDataSource.
@@ -55,6 +56,10 @@ When everything is done and running, check the following:
 
 # Tips & Advice.
 
+Mapper signature example
+ ```
+fun PokemonDao.toPokemonDto(): PokemonDto
+ ```
 Use case structure:
  ```
  class FooUseCase {
@@ -76,7 +81,7 @@ fun example(fooUseCase: FooUseCase) {
 * Domain
 * Data Access Object / DAO
 * Data Transfer Object / DTO
-* Mapper
+* Mapper function
 * UseCase
 * invoke operator
 
