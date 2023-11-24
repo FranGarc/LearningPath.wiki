@@ -64,8 +64,8 @@ When everything is done and running, check the following:
 * AndroidEntryPoint
 * Annotation: @Module, @installIn , @EntryPoint, @Inject
 
-
-
+  
+  
 
 # Additional resources.
 @Provides function example
