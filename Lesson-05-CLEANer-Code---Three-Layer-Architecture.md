@@ -39,15 +39,15 @@ For a first approach, we'll simulate this architecture with different packages:
 /ui/
     ... Activities, ViewModels, composables, etc.
     /data/
-    ... Datasources, Data Access Objects (DAO), Repositories, etc. (at the moment: MockDataSource)
+    ... Datasources, Data Transfer Objects (DTO), Repositories, etc. (at the moment: MockDataSource)
     /domain/
-    ... UseCases, Data Transfer Objects (DTO), Mappers, etc.
+    ... UseCases, Entities, Mappers, etc.
 
  ```
 
 Our current /data/model package is actually doing both functions, as DAO (the object with all the information our Datasource brings) and DTO (the object that transfer the data we need to the UI).
 
-You need to create a domain package, with a dto package where to store the classes that will transfer data to our UI.
+You need to create a domain package, with an model package where to store the classes that will transfer data to our UI.
 
 Also a usecase package inside domain to store our UseCases.
 
@@ -56,10 +56,10 @@ Also a usecase package inside domain to store our UseCases.
 
 * Create a /domain package.
 * Create a /domain/model package.
-* Create the Data Transfer Objects (for this moment, copy the ones in /data/model and add "Dto" to the end of their name: i.e. PokemonDto).
-* Rename the classes in /data/model to end in "Dao": i.e. PokemonDao.
-* Create a DataSourceAdapter Interface inside the domain package. Give it the _getPokemonList()_ and _getPokemonDetails(pokemonName)_ methods. Return types must be Dto, this is, domain objects.
-* Give the DTO main classes (PokemonDto and PokemonDetailDto) mapper extension functions so you can instantiate a DTO object from a DAO object. Check [Tips & Advice](#tips--advice) for a signature sample 
+* Create the Entity Objects (for this moment, copy the ones in /data/model).
+* Rename the classes in /data/model to end in "Dto": i.e. PokemonDto.
+* Create a DataSourceAdapter Interface inside the domain package. Give it the _getPokemonList()_ and _getPokemonDetails(pokemonName)_ methods. Return types must be entities, this is, domain objects.
+* Give the Entity main classes (Pokemon and PokemonDetail) mapper extension functions so you can instantiate an Entity object from a DTO object. Check [Tips & Advice](#tips--advice) for a signature sample 
 * Have our MockDataSource implement the Interface you just created. You'll need to change the return type to the Domain ones. Use the mappers for that.
 
 * Create a /domain/usecase packages.
@@ -75,7 +75,7 @@ When everything is done and running, check the following:
 
 Mapper signature example
  ```
-fun PokemonDao.toPokemonDto(): PokemonDto
+fun PokemonDto.toPokemon(): Pokemon
  ```
 Use case structure:
  ```
@@ -98,7 +98,7 @@ fun example(fooUseCase: FooUseCase) {
 * Clean Code
 * SOLID Principles
 * Domain
-* Data Access Object / DAO
+* Domain Entity
 * Data Transfer Object / DTO
 * Mapper function
 * UseCase

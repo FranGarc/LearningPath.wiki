@@ -25,7 +25,7 @@ The sprites object in the pokeapi json contains the following:
     
 **Check all these objects for several pokemon, making sure you get a good idea of which ones will have urls for the list of pokemon you're pulling from the API. If you're using the whole list of (at the time of writing) 1292 pokemon, you want to make sure you know about this, since the closer to the end the more likely most of these objects won't have an URL.**
 
-You'll need to include the objects you decide to work with in your DAO/DTO models.
+You'll need to include the objects you decide to work with in your Entity/DTO models.
 
 ### Grid instead of List
 
@@ -41,7 +41,7 @@ Instead of a list of rows, we'll give grid a go.
 - The color for the stats will be different for those whose value is under 77 (average value of the 6 average base stat values according to https://pokemon.fandom.com/wiki/Statistics). 
 
 ### Extra
-- Like our DAO and DTO models, we can have UI models that are specific to the UI layer and are mapped from DTO models. These UI models will have whatever we actually need in the UI: transformation of Height and Weight, getting the color from the Type, or how to decide which sprite to use (if _this_ sprite is null/empty, then use _that one_, otherwise _this other one_, or _this default_).
+- Like our Entity and DTO models, we can have UI models that are specific to the UI layer and are mapped from Entity models. These UI models will have whatever we actually need in the UI: transformation of Height and Weight, getting the color from the Type, or how to decide which sprite to use (if _this_ sprite is null/empty, then use _that one_, otherwise _this other one_, or _this default_).
 - You can add another option to navigate the tabs (besides the default "tap on the tag"): swiping. 
 
 # Tips & Advice.
