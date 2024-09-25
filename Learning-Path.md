@@ -20,3 +20,4 @@ The purpose of this wiki is to record the different lessons.
    * [Lesson 8: Compose GUI](https://github.com/FranGarc/LearningPath/wiki/Lesson-08-Compose-GUI---Makeover) - Makeover.
    * [Lesson 9: Network Calls - 2](https://github.com/FranGarc/LearningPath/wiki/Lesson-09-Network-Calls---Error-handling) - Error Handling.
    * [Lesson 10: Dependency Management](https://github.com/FranGarc/LearningPath/wiki/Lesson-10-Dependency-Management---version-catalog-migration) - Version Catalog migration.
+   * [Lesson 11: Domain Driven Design](https://github.com/FranGarc/LearningPath/wiki/Lesson-11-Domain-Driven-Development-%E2%80%90-Making-it-make-sense) - Making-it-make-sense.
